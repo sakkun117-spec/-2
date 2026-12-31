@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>オープンチャット案内</title>
+  <style>
+    body {
+      background-color: #b4b5dc; /* 背景の薄紫色 */
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;
+      margin: 0;
+      padding: 20px 16px;
+      color: #44476a;
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 480px;
+      margin: 0 auto;
+    }
+    .card {
+      background-color: #ffffff;
+      border-radius: 16px; /* カードの角丸 */
+      padding: 24px 20px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    }
+    .card p {
+      margin: 0 0 18px 0;
+      font-size: 15px;
+    }
+    .card p:last-child {
+      margin-bottom: 0;
+    }
+    h2 {
+      font-size: 19px;
+      margin: 0 0 16px 0;
+      font-weight: bold;
+      color: #44476a;
+    }
+    .tag-list {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px; /* ボタン同士の縦の間隔 */
+    }
+    .tag {
+      display: inline-block;
+      border: 1.5px solid #5c6088; /* 枠線の色 */
+      border-radius: 999px; /* カプセル型の丸み */
+      padding: 4px 14px;
+      color: #7c80a8;
+      text-decoration: none;
+      font-size: 15px;
+      background-color: #ffffff;
+    }
+    footer {
+      margin-top: 24px;
+      padding: 0 4px;
+      font-size: 13px;
+      color: #44476a;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- 上のカード（説明文） -->
+    <div class="card">
+      <p>ルールを確認したい時は、関連するハッシュタグを探してタップしてみてください。</p>
+      <p>一方、お知らせや臨時的な連絡は「大事なノート」で投稿します。管理人側の都合上、この方法で分けていますので、確認する際は参考にしてください。</p>
+    </div>
+
+    <!-- 下のカード（ハッシュタグ一覧） -->
+    <div class="card">
+      <h2>ハッシュタグ一覧</h2>
+      <div class="tag-list">
+        <span class="tag">#ルール 📘</span>
+        <span class="tag">#迷惑行為の定義 ⚠️</span>
+        <span class="tag">#ハッシュタグ一覧例 🗒️</span>
+        <span class="tag">#Auto-replyの使い方 🤖</span>
+        <span class="tag">#ラグい時の対処法 🍫</span>
+        <span class="tag">#For International Members 🌍</span>
+        <span class="tag">#discord鯖はこちらから</span>
+      </div>
+    </div>
+
+    <!-- コピーライト -->
+    <footer>
+      © 2023 オープンチャット. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
